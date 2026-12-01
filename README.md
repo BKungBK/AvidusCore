@@ -11,3 +11,8 @@ Run the installer, open **AvidusCore Launcher**, and choose **Install**. The lau
 ## Release files
 
 Game packages and update manifests are attached to [GitHub Releases](https://github.com/BKungBK/AvidusCore/releases). Only download the launcher installer above; the launcher handles the game package and updates.
+
+## Credits
+
+- Character model "Black Sugar" by soun.dhaptics (VRM). Used for this free playtest only, not for commercial use.
+- Animations: Universal Animation Library, Synty Animation Base Locomotion, Mixamo.
